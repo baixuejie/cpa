@@ -1,0 +1,95 @@
+# Local editor/agent state
+.codex/
+.agents/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+config.yaml
+config.local.yaml
+config.*.yaml
+!config.example.yaml
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Auth credentials and account exports
+auth/
+auths/
+credentials.json
+credentials.*.json
+token.json
+tokens.json
+accounts.json
+kiro-account*.json
+kiro-*.json
+oauth*.json
+*auth*.json
+*token*.json
+*credential*.json
+!*example*.json
+!*.example.json
+
+# Runtime data, caches, and databases
+data/
+cache/
+tmp/
+temp/
+logs/
+kiro-cache/
+**/kiro-cache/
+**/input-segments/
+pgstore/
+postgres-data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.dump
+*.backup
+
+# Build outputs
+dist/
+build/
+out/
+target/
+bin/
+coverage/
+*.cover
+*.prof
+*.test
+CLIProxyAPI/CLIProxyAPI
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Go local artifacts
+.go-build/
+go.work
+go.work.sum
+
+# Docker/local deployment state
+docker-compose.override.yml
+docker-compose.*.override.yml
+*.pid
+
+# Archives and large local exports
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
